@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #00FF41;
+  --color-neon-magenta: #FF00FF;
+  --color-neon-cyan: #00FFFF;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #00FF41;
+    cursor: default;
+    overflow: hidden;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
+
+@layer components {
+  .neon-border-green {
+    border: 1px solid var(--color-neon-green);
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+  }
+
+  .neon-border-magenta {
+    border: 1px solid var(--color-neon-magenta);
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+  }
+
+  .neon-text-green {
+    color: var(--color-neon-green);
+    text-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+  }
+
+  .neon-text-magenta {
+    color: var(--color-neon-magenta);
+    text-shadow: 0 0 8px rgba(255, 0, 255, 0.6);
+  }
+
+  .neon-text-white {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  }
+
+  .glass-panel {
+    background: rgba(0, 255, 65, 0.05);
+    border: 1px solid rgba(0, 255, 65, 0.2);
+  }
+
+  .scanlines {
+    background: linear-gradient(
+      rgba(18, 16, 16, 0) 50%,
+      rgba(0, 0, 0, 0.25) 50%
+    );
+    background-size: 100% 4px;
+    z-index: 10;
+    pointer-events: none;
+  }
+}
